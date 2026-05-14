@@ -21,7 +21,7 @@
 
 ## About
 
-I build scalable systems that combine **LLMs, automation, cloud infrastructure, IoT, and voice AI** into intelligent real-world solutions. My focus is on production-ready agentic AI — not demos.
+I build scalable systems that combine **LLMs, automation, cloud infrastructure, IoT, and voice AI** into intelligent real-world solutions. My focus is on production-ready agentic AI not demos.
 
 - Building AI agents, workflow automations, and cloud-native apps
 - Working with LLMs, Voice AI, and real-time automation
@@ -31,14 +31,14 @@ I build scalable systems that combine **LLMs, automation, cloud infrastructure, 
 
 ## Tech Stack
 
-**AI / LLMs** — OpenAI, LangChain, GPT-4, Whisper, TensorFlow, PyTorch, NLP, Computer Vision
-**Automation** — n8n, API integrations, webhooks, ETL pipelines
-**Voice AI** — Retell AI, ElevenLabs, multilingual bots, WhatsApp/Instagram/Messenger automation
-**Cloud** — AWS (EC2, Lambda, S3, IoT Core), Azure (B2C, Functions, CosmosDB), GCP (Compute, Firestore)
-**DevOps** — Docker, Kubernetes, GitHub Actions, GitLab CI/CD, Nginx, Linux
-**Backend** — Python (FastAPI, Flask, Django), Node.js, PostgreSQL, MongoDB, Firebase
-**Frontend** — React, Vue, JavaScript
-**IoT / Embedded** — Raspberry Pi, ESP32, STM32, Arduino, MQTT, BLE, NB-IoT, Altium, KiCad
+- **AI / LLMs**  OpenAI, LangChain, GPT-4, Whisper, TensorFlow, PyTorch, NLP, Computer Vision 
+- **Automation**  n8n, API integrations, webhooks, ETL pipelines 
+- **Voice AI**  Retell AI, ElevenLabs, multilingual bots, WhatsApp/Instagram/Messenger automation 
+- **Cloud**  AWS (EC2, Lambda, S3, IoT Core), Azure (B2C, Functions, CosmosDB), GCP (Compute, Firestore) 
+- **DevOps**  Docker, Kubernetes, GitHub Actions, GitLab CI/CD, Nginx, Linux 
+- **Backend**  Python (FastAPI, Flask, Django), Node.js, PostgreSQL, MongoDB, Firebase 
+- **Frontend**  React, Vue, JavaScript 
+- **IoT / Embedded**  Raspberry Pi, ESP32, STM32, Arduino, MQTT, BLE, NB-IoT, Altium, KiCad 
 
 ---
 
