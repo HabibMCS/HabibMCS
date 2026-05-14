@@ -1,186 +1,72 @@
-# Hi there, I'm Habib Hussain 👋
+<h1 align="center">Habib Hussain</h1>
+<h3 align="center">Electrical Engineer · Agentic AI · DevOps & IoT</h3>
 
-### Electrical Engineer • Agentic AI Automation • DevOps & IoT Developer
-
-I build scalable AI-powered systems combining **LLMs, Automation, Cloud Infrastructure, IoT, and Voice AI** to create intelligent real-world solutions.
-
----
-
-## 🚀 About Me
-
-* Building AI agents, workflow automations, and cloud-native applications
-* Working with LLMs, Voice AI, and real-time automation systems
-* Experienced in AWS, DevOps, IoT, backend systems, and embedded hardware
-* Passionate about turning complex ideas into production-ready solutions
+<p align="center">
+  <a href="mailto:habibhussainsolangi783@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=HabibMCS&style=flat-square&color=blue" />
+</p>
 
 ---
 
-# 🧠 Tech Stack
-
-## AI, Machine Learning & LLMs
-
-* OpenAI API, GPT-4, LangChain
-* TensorFlow, PyTorch, Scikit-learn
-* NLP, Recommendation Systems, Computer Vision
-* Pandas, NumPy, ETL Pipelines
-* AI Dashboards & Intelligent Automation
+<!-- Typing animation - first dynamic element visitors see -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+AI+agents+%26+automation+systems;Designing+cloud-native+architectures;Bridging+LLMs+with+real-world+IoT;Turning+complex+ideas+into+production" />
+  </a>
+</p>
 
 ---
 
-## 🤖 Automation & Workflow Orchestration
+## About
 
-* N8N Automation Workflows
-* API Integrations & Webhooks
-* Data Pipelines & Process Automation
-* Cross-platform Service Integrations
-* Workflow Optimization & Monitoring
+I build scalable systems that combine **LLMs, automation, cloud infrastructure, IoT, and voice AI** into intelligent real-world solutions. My focus is on production-ready agentic AI — not demos.
 
----
-
-## 🎙 Voice AI & Conversational Systems
-
-* Retell AI Voice Agents
-* OpenAI Whisper & ElevenLabs
-* Multilingual Voice Bots
-* Speech-to-Text / Text-to-Speech
-* WhatsApp, Instagram & Messenger Automation
-* AI Customer Support & Lead Generation Systems
+- Building AI agents, workflow automations, and cloud-native apps
+- Working with LLMs, Voice AI, and real-time automation
+- Experienced across AWS, DevOps, IoT, backend, and embedded hardware
 
 ---
 
-## ☁ Cloud Infrastructure & DevOps
+## Tech Stack
 
-### AWS
-
-* EC2, Lambda, S3
-* DynamoDB, RDS
-* AWS IoT Core
-* Serverless Architectures
-
-### Azure
-
-* Azure B2C (AD)
-* Azure Functions
-* CosmosDB
-* Virtual Machines
-
-### Google Cloud Platform
-
-* Compute Engine
-* Firestore
-* Cloud Functions
-* IoT Services
-
-### DevOps
-
-* Docker & Kubernetes
-* GitHub Actions & GitLab CI/CD
-* Ubuntu/Linux Server Management
-* Nginx & Shell Scripting
+**AI / LLMs** — OpenAI, LangChain, GPT-4, Whisper, TensorFlow, PyTorch, NLP, Computer Vision
+**Automation** — n8n, API integrations, webhooks, ETL pipelines
+**Voice AI** — Retell AI, ElevenLabs, multilingual bots, WhatsApp/Instagram/Messenger automation
+**Cloud** — AWS (EC2, Lambda, S3, IoT Core), Azure (B2C, Functions, CosmosDB), GCP (Compute, Firestore)
+**DevOps** — Docker, Kubernetes, GitHub Actions, GitLab CI/CD, Nginx, Linux
+**Backend** — Python (FastAPI, Flask, Django), Node.js, PostgreSQL, MongoDB, Firebase
+**Frontend** — React, Vue, JavaScript
+**IoT / Embedded** — Raspberry Pi, ESP32, STM32, Arduino, MQTT, BLE, NB-IoT, Altium, KiCad
 
 ---
 
-## 🌐 Backend & Full Stack Development
+## Current Focus
 
-### Backend
-
-* Python (FastAPI, Flask, Django)
-* Node.js
-
-### Frontend
-
-* React.js
-* Vue.js
-* JavaScript
-
-### Databases
-
-* PostgreSQL
-* MySQL
-* MongoDB
-* Firebase
-
-### Systems
-
-* Authentication & Authorization
-* Secure APIs
-* Real-time Applications
-* Admin Dashboards
+Agentic AI systems · Autonomous workflow automation · Voice AI infrastructure · AI + IoT integrations
 
 ---
 
-## 📡 IoT & Edge Computing
+## GitHub Activity
 
-* Raspberry Pi, ESP32, Arduino, STM32
-* MQTT, BLE, I2C, SPI, UART
-* Sensor Integration & Automation
-* Smart Home & Office Systems
-* Cloud-connected IoT Architectures
-* NFC, RFID, NB-IOT, NTN & Gateways
-* Real-time Monitoring & Control
+<p align="center">
+  <img height="165" src="https://github-profile-trophy.vercel.app/?username=HabibMCS&theme=tokyonight" />
+</p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=HabibMCS&theme=tokyonight" />
+</p>
 
-## ⚡ Embedded Systems & Hardware Design
-
-* PCB Design (Altium, KiCad)
-* Firmware Development (C/C++, MicroPython)
-* RTOS & Embedded Linux
-* Sensor Interfacing
-* Power Electronics & Motor Drivers
-* Real-time Embedded Systems
+<!-- Activity graph - shows commit pattern visually -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HabibMCS&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
 ---
 
-# 📌 Current Focus
+## Open to Collaborate On
 
-* Agentic AI Systems
-* Autonomous Workflow Automation
-* Voice AI Infrastructure
-* Scalable Cloud Architectures
-* AI + IoT Integrations
-
----
-
-# 🤝 Open to Collaborate On
-
-* AI Agents & LLM Applications
-* Automation Platforms
-* Voice AI Solutions
-* IoT & Smart Systems
-* Cloud & DevOps Projects
-* Full Stack AI Products
-
----
-
-# 📫 Connect With Me
-
-* Email: [habibhussainsolangi783@gmail.com]
-
----
-
-# ⚡ Philosophy
+AI agents, automation platforms, voice AI, IoT systems, cloud/DevOps projects, full-stack AI products.
 
 > Building intelligent systems that automate, scale, and solve real-world problems.
-
----
-
-# 📊 GitHub Stats
-
-```md
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HabibMCS&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HabibMCS&layout=compact&theme=tokyonight)
-```
-
----
-
-# 🛠 Optional Badges
-
-```md
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-```
