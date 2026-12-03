@@ -23,9 +23,9 @@
 
 I build scalable systems that combine **LLMs, automation, cloud infrastructure, IoT, and voice AI** into intelligent real-world solutions. My focus is on production-ready agentic AI not demos.
 
+- Experienced across AWS, DevOps, IoT, backend, and embedded hardware
 - Building AI agents, workflow automations, and cloud-native apps
 - Working with LLMs, Voice AI, and real-time automation
-- Experienced across AWS, DevOps, IoT, backend, and embedded hardware
 
 ---
 
@@ -44,7 +44,7 @@ I build scalable systems that combine **LLMs, automation, cloud infrastructure, 
 
 ## Current Focus
 
-Agentic AI systems · Autonomous workflow automation · Voice AI infrastructure · AI + IoT integrations
+Embedded Hardware & IoT · Agentic AI systems · Autonomous workflow automation · Voice AI infrastructure · AI + IoT integrations
 
 ---
 
@@ -67,6 +67,6 @@ Agentic AI systems · Autonomous workflow automation · Voice AI infrastructure 
 
 ## Open to Collaborate On
 
-AI agents, automation platforms, voice AI, IoT systems, cloud/DevOps projects, full-stack AI products.
+IoT systems, AI agents, automation platforms, voice AI, cloud/DevOps projects, full-stack AI products.
 
 > Building intelligent systems that automate, scale, and solve real-world problems.
